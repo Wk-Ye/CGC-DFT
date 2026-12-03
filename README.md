@@ -25,7 +25,7 @@ pip install -r configurations.cfg
 ## 2. Launch
 
 
-Run `CGC-DFT.exe`. It is a self-contained one-file build; Python does not need to be installed. Place the `.exe` in a writable folder (for example `D:\CGC-DFT\`). On first launch it creates `lib\` next to the executable and seeds it with `water.lib`.
+Run `CGC-DFT.exe` (extracted from CGC-DFT.part1.rar and CGC-DFT.part2.rar). It is a self-contained one-file build; Python does not need to be installed. Place the `.exe` in a writable folder (for example `D:\CGC-DFT\`). On first launch it creates `lib\` next to the executable and seeds it with `water.lib`.
 
 The one-file build extracts its runtime files into the working directory. Launch it from its own folder, or use the included `run_exe.bat` (it changes to the executable folder first).
 
