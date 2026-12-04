@@ -223,30 +223,7 @@ The cation and anion charge totals differ. Correct the concentrations/charges or
 
 **How do I add a new fluid database entry?**  
 Put a `.lib` or `.dat` file in the `Obj.dat` format into `lib/`, then click **Refresh** on Parameter Setup.
-
-## 8. Rebuilding the EXE
-
-With PyInstaller installed:
-
-```bat
-pyinstaller --noconfirm --clean --onefile --windowed --noupx ^
-  --runtime-tmpdir "." ^
-  --name CGC-DFT --icon ICON.ico ^
-  --add-data "CGC_SOLVERENGINE.cfg;." ^
-  --add-data "lib\water.lib;lib" ^
-  "CGC-DFT-GUI.py"
-```
-
-The result is `dist\CGC-DFT.exe`. The icon embedded in the executable is `ICON.ico`; the sidebar logo is embedded in the Python source as a base64 PNG, so no runtime icon files are needed.
-
-
-For diagnostics, either executable also accepts:
-
-```bat
-CGC-DFT.exe --self-test
-```
-
-This runs the complete 39-point water example and writes `self_test.log` next to the executable. 
+ 
 
 ---
 
