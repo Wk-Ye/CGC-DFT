@@ -5,7 +5,7 @@
 Programme for CGC-DFT
 
 Author: Wenkai Ye
-Data: 2026-05-18
+Data: 2026-12-03
 Version: 1.0
 
 Example: H2O in Au(100)
