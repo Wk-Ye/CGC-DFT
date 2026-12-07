@@ -13,10 +13,11 @@ Example: H2O in Au(100)
 '''
 
 '''
-# =========================== Citation Requirement===========================
+========================================= Citation Requirement=========================================
 Please cite the following literature when performing the program:
-W. Ye, T. Jin, X. Deng, et al. Chemical Engineering Science, 2027, 125830.
-# ===========================================================================
+1. W. Ye, T. Jin, X. Deng, et al. Chemical Engineering Science, 2027, 125830.
+2. W. Ye, T. Ji, L. Mu, et al. The Journal of Physical Chemistry C, 2026, 130(11): 4315–4322.
+=======================================================================================================
 '''
 
 import numpy as np
