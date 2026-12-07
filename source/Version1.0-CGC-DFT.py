@@ -12,11 +12,12 @@ Example: H2O in Au(100)
 
 '''
 
+'''
 # =========================== Citation Requirement===========================
 Please cite the following literature when performing the program:
 W. Ye, T. Jin, X. Deng, et al. Chemical Engineering Science, 2027, 125830.
 # ===========================================================================
-
+'''
 
 import numpy as np
 from scipy.special import erf
