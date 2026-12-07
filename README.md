@@ -1,7 +1,7 @@
 # CGC-DFT
 This desktop application implements Coarse-Grained Cluster Density Functional Theory (CGC-DFT) calculations for studying interfacial fluid microstructure distributions. It guides the user through fluid structure parameters, environment parameters and a distance grid, runs `CGC_SOLVERENGINE.cfg` with a live progress monitor, and writes `Obj.dat`, `Env.dat` and `Result.dat` together with embedded charts.
 
-The basic principle for CGC-DFT can be found from `W. Ye, et al. Chemical Engineering Science, 2026, xxxx`.
+The basic principle for CGC-DFT can be found from `W. Ye, et al. Chemical Engineering Science, 2027, 125830`.
 
 
 
@@ -226,7 +226,7 @@ Put a `.lib` or `.dat` file in the `Obj.dat` format into `lib/`, then click **Re
 
 ---
 
-CGC-DFT v1.0 · Calculation core based on Wenkai Ye's CGC-DFT model (2026-12-03) and is licensed under the MIT License. The software was completed with the assistance of DeepSeek-V4.1-flash. Source coding is also provided in the `source\Version1.0-CGC-DFT.py`. Application (or any possible modifications) of CGC-DFT in any published work, presentation, or distributed code is encouraged to mandate citation of the original CGC-DFT paper, `W. Ye, et al. Chemical Engineering Science, 2026, xxxx`. 
+CGC-DFT v1.0 · Calculation core based on Wenkai Ye's CGC-DFT model (2026-12-03) and is licensed under the MIT License. The software was completed with the assistance of DeepSeek-V4.1-flash. Source coding is also provided in the `source\Version1.0-CGC-DFT.py`. Application (or any possible modifications) of CGC-DFT in any published work, presentation, or distributed code is encouraged to mandate citation of the original CGC-DFT paper, `W. Ye, et al. Chemical Engineering Science, 2027, 125830`. 
 
 
 Copyright © [2026] Wenkai Ye. 
